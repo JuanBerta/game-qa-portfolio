@@ -4,11 +4,11 @@ Welcome! This repository serves as a public archive of bug reports, quality-of-l
 
 ## 📁 Portfolio Index
 
-Full index of all **28 bug reports** and **19 feedback reports**, grouped by game.
+Full index of all **28 bug reports** and **20 feedback reports**, grouped by game.
 
 ### 🎮 BitCraft Online (Clockwork Labs)
 
-**Feedback reports (16)**
+**Feedback reports (17)**
 * **[FB-001] Passive Resource Harvesting Loops via Placeables** | *Feature Proposal / Economy & Professions*
 * **[FB-002] Market Improvements: Supporting High-Volume Trade & Fractional Pricing** | *Feature Proposal / Economy & UI Friction*
 * **[FB-003] Multi-Worker Indicators and World Label Visualization for Crafting Stations** | *UI / Crafting & World Labels*
@@ -25,6 +25,7 @@ Full index of all **28 bug reports** and **19 feedback reports**, grouped by gam
 * **[FB-017] Reworking Prospecting Loop and High Breadcrumb Requirements** | *Feedback / Gathering & Progression*
 * **[FB-018] Displaying Maximum Crafting/Gathering Duration Based on Remaining Stamina** | *Feedback / UI & Quality of Life*
 * **[FB-019] Auto-Resume Gathering/Crafting After Stamina Recovery and Auto-Eat Food When Effects Expire** | *Feedback / Quality of Life & Stamina Management*
+* **[FB-020] Display Expected EXP Gain Before and During Crafting/Processing** | *Feedback / UI & Quality of Life*
 
 **Bug reports (22)**
 * **[BUG-001] Float Precision Error Prevents Teleportation at Exact Energy Values** | *Functional / Mathematics & Precision*

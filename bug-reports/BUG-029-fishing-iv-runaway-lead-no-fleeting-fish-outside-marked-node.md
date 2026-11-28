@@ -29,7 +29,7 @@ The quest guides the player to a specific fishing node. When the player fishes a
 ## Preconditions & Steps to Reproduce
 1. Have the quest **Fishing IV: A Runaway Lead** active.
 2. Ignore the fishing node marked by the quest and go to a different ocean fish node (e.g., a *Frenzied School Of Briny Linus* node).
-3. Fish repeatedly at that node and catch several fish (the screenshot shows 3 consecutive catches of 23 EXP each).
+3. Keep fishing at that node until its timer is almost over, catching fish continuously (the screenshot shows consecutive catches of 23 EXP each).
 4. Observe whether a Fleeting Fish appears and whether the quest tooltip hint (Press `U` to toggle tooltips) shows one.
 
 ---
@@ -46,7 +46,7 @@ The quest guides the player to a specific fishing node. When the player fishes a
 ## Technical Observations & Potential Causes
 * **Quest-Scoped Spawn Condition:** The Fleeting Fish spawn may be tied to the specific node/resource ID the quest points to, instead of to the general "ocean fish" category described in the quest text.
 * **Misleading Quest Text:** If the restriction is intended, the description ("when catching ocean fish") does not communicate it, and the player loses time at nodes that can never trigger the event.
-* **Note on Reproducibility:** The quest describes the event as a *chance*, so a low spawn rate could also explain a few failed attempts. This report is based on repeated catches at a non-marked node with no Fleeting Fish appearing; the rate at the marked node was not measured.
+* **Note on Reproducibility:** The quest describes the event as a *chance*, so a low spawn rate could also explain a few failed attempts. In this case the player fished continuously until the node's timer was almost over and no Fleeting Fish appeared at all, which makes bad luck unlikely; the rate at the marked node was not measured.
 
 ## Screenshot
 

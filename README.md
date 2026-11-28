@@ -4,7 +4,7 @@ Welcome! This repository serves as a public archive of bug reports, quality-of-l
 
 ## 📁 Portfolio Index
 
-Full index of all **28 bug reports** and **20 feedback reports**, grouped by game.
+Full index of all **29 bug reports** and **20 feedback reports**, grouped by game.
 
 ### 🎮 BitCraft Online (Clockwork Labs)
 
@@ -27,7 +27,7 @@ Full index of all **28 bug reports** and **20 feedback reports**, grouped by gam
 * **[FB-019] Auto-Resume Gathering/Crafting After Stamina Recovery and Auto-Eat Food When Effects Expire** | *Feedback / Quality of Life & Stamina Management*
 * **[FB-020] Display Expected EXP Gain Before and During Crafting/Processing** | *Feedback / UI & Quality of Life*
 
-**Bug reports (22)**
+**Bug reports (23)**
 * **[BUG-001] Float Precision Error Prevents Teleportation at Exact Energy Values** | *Functional / Mathematics & Precision*
 * **[BUG-002] Keybinds Settings Window Cannot Be Closed with Escape Key** | *UI/UX / Accessibility & Controls*
 * **[BUG-003] Unparsed Rich Text Tags Display in Quest Objective Text** | *UI / Formatting & Localization*
@@ -50,6 +50,7 @@ Full index of all **28 bug reports** and **20 feedback reports**, grouped by gam
 * **[BUG-025] Station Job Progress Bar Distorts Max Value to 1 on Buff Activation or Expiration** | *UI / Crafting & Progress Visuals*
 * **[BUG-026] Other Player Volume Entry Lacks Numeric Display and Value Renders Left-Aligned Until Audio Panel Is Reopened** | *UI / Audio Settings*
 * **[BUG-027] Gathering, Crafting, and Other Action Audio Cues Intermittently Stop Working; Restart Does Not Always Restore Them** | *Audio / System Mechanics*
+* **[BUG-029] Fishing IV: A Runaway Lead Quest Does Not Spawn Fleeting Fish When Fishing at Nodes Other Than the Quest-Marked Node** | *Gameplay / Quests & Fishing*
 
 ### 🎮 Bitjita (Bitcraft Online Third Party Website)
 
